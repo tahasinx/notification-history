@@ -44,6 +44,8 @@ the app on a physical phone.
 
 ## GitHub Actions
 
-The Android workflow runs tests, lint, and type-checks, then builds a debug APK
+The Android workflow runs tests, lint, and type-checks, then builds a release APK
 on pushes to `main`, pull requests, or manual dispatch. Download the
-`notification-history-debug-apk` artifact from a successful workflow run.
+`notification-history-release-apk` artifact from a successful workflow run.
+The current release build uses the default Android debug signing key for
+personal testing; it is not signed for Google Play distribution.
